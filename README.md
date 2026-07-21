@@ -1,265 +1,212 @@
-<h1 align="center">Hi 👋, I'm Suryakant Chandanna Zalaki</h1>
+<div align="center">
 
-<h3 align="center">
-💻 Full Stack Web Developer | BCA Student | Passionate Learner
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suryakant%20Chandanna%20Zalaki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20Frontend%20Developer%20%7C%20Open%20Source%20Learner&descAlignY=55&descSize=18"/>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Web+Developer;Frontend+Developer;Java+%7C+Python+%7C+JavaScript;Always+Learning+New+Technologies;Welcome+To+My+GitHub+Profile!"/>
-</p>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=Suryakant-Zalaki&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
-<img src="https://img.shields.io/github/followers/Suryakant-Zalaki?style=for-the-badge&logo=github"/>
-<img src="https://img.shields.io/github/stars/Suryakant-Zalaki?style=for-the-badge"/>
-</p>
-
----
-
-# 🚀 About Me
-
-🎓 BCA Student (2023–2026)
-
-🌱 Currently Learning
-- Full Stack Web Development
-- React.js
-- Node.js
-- Express.js
-- MySQL
-
-💻 Passionate about creating responsive websites and real-world applications.
-
-🎯 Goal:
-Become a Software Engineer in a leading IT company.
-
-📍 Karnataka, India
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Hi+There!+I'm+Suryakant+%F0%9F%91%8B;Full+Stack+Web+Developer+%F0%9F%92%BB;Frontend+Developer+%7C+React.js+%E2%9A%9B%EF%B8%8F;BCA+Student+2023+-+2026+%F0%9F%8E%93;Open+Source+Learner+%F0%9F%8C%B1;Building+Real+World+Projects+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
-<a href="mailto:suryakantczalaki@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
+<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif/Developer.gif" width="450">
 
-<a href="https://github.com/Suryakant-Zalaki">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
+<br/>
 
-</p>
+<img src="https://komarev.com/ghpvc/?username=Suryakant-Zalaki&label=Profile%20Views&color=6c63ff&style=for-the-badge" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/Suryakant-Zalaki?label=Followers&style=for-the-badge&color=6c63ff" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/Suryakant-Zalaki?label=Stars&style=for-the-badge&color=6c63ff" alt="Stars"/>
 
----
+</div>
 
-# ⚡ Tech Arsenal
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 💻 Languages
+## 🚀 About Me
 
-<p align="center">
+```yaml
+name: "Suryakant Chandanna Zalaki"
+education: "Bachelor of Computer Applications (BCA), 2023 – 2026"
+role: ["Full Stack Web Developer", "Frontend Developer", "Open Source Learner"]
+location: "Karnataka, India"
+focus: "Building responsive, user-friendly web applications"
+currently: "Sharpening skills through real-world projects"
+fun_fact: "I turn ☕ into 💻 code every single day"
+```
 
-<img src="https://skillicons.dev/icons?i=java"/>
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=python"/>
+🎓 **Pursuing BCA (2023 – 2026)** &nbsp;|&nbsp; 📍 **Karnataka, India** &nbsp;|&nbsp; 📧 **suryakantczalaki@gmail.com**
 
-<img src="https://skillicons.dev/icons?i=javascript"/>
+I am a passionate BCA student and aspiring **Full Stack Web Developer**. I enjoy creating responsive, user-friendly websites and learning modern web technologies. I am continuously improving my coding, problem-solving, and development skills through real-world projects.
 
-</p>
+</div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-## 🎨 Frontend
+## 🌱 Currently Learning
 
-<p align="center">
+<div align="center">
 
-<img src="https://skillicons.dev/icons?i=html"/>
+![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/-Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=css"/>
+</div>
 
-<img src="https://skillicons.dev/icons?i=bootstrap"/>
+## 💻 Tech Stack
 
-<img src="https://skillicons.dev/icons?i=react"/>
+<div align="center">
 
-</p>
+**Languages**
 
----
+<img src="https://skillicons.dev/icons?i=html,css,js,java,py&theme=dark" />
 
-## ⚙ Backend
+**Frontend**
 
-<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=nodejs"/>
+**Backend**
 
-<img src="https://skillicons.dev/icons?i=express"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
 
-</p>
+**Database**
 
----
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
-## 🗄 Database
+**Tools**
 
-<p align="center">
+<img src="https://skillicons.dev/icons?i=vscode,git,github,postman,figma&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=mysql"/>
+</div>
 
-</p>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
----
+## 🚀 Featured Projects
 
-## 🛠 Tools
+<div align="center">
 
-<p align="center">
+<table>
+<tr>
+<td width="50%">
 
-<img src="https://skillicons.dev/icons?i=vscode"/>
+### 🎤 AI Mock Interview System
+Resume Upload • AI Interview Questions • AI Evaluation • Performance Analysis • AI Score & Feedback
 
-<img src="https://skillicons.dev/icons?i=git"/>
+`HTML` `CSS` `JavaScript` `Python` `MySQL`
 
-<img src="https://skillicons.dev/icons?i=github"/>
+</td>
+<td width="50%">
 
-<img src="https://skillicons.dev/icons?i=figma"/>
+### 🚗 Vehicle Breakdown Assistant
+Emergency Vehicle Assistance • User Friendly Interface • Responsive Design
 
-</p>
+`HTML` `CSS` `JavaScript` `MySQL`
 
----
+</td>
+</tr>
+<tr>
+<td width="50%">
 
-# 🚀 Featured Projects
+### 😴 Driver Drowsiness Detection
+AI Face Detection • Driver Alert System • OpenCV Powered
 
-## 🎤 AI Mock Interview System
+`Python` `OpenCV`
 
-✔ Resume Upload
+</td>
+<td width="50%">
 
-✔ AI Interview Questions
+### 💰 Budget & Expense Tracker
+Income & Expense Tracking • Responsive Design • Local Storage
 
-✔ AI Score & Feedback
+`HTML` `CSS` `JavaScript`
 
-✔ Performance Analysis
+</td>
+</tr>
+</table>
 
-**Tech:** HTML • CSS • JavaScript • Python • MySQL
+📌 *Explore more on my [GitHub Repositories](https://github.com/Suryakant-Zalaki?tab=repositories)*
 
----
+</div>
 
-## 🚗 Vehicle Breakdown Assistant
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-✔ Emergency Vehicle Assistance
+## 📊 GitHub Analytics
 
-✔ User Friendly Interface
+<div align="center">
 
-✔ Responsive Design
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Suryakant-Zalaki&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryakant-Zalaki&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9"/>
 
-**Tech:** HTML • CSS • JavaScript • MySQL
+<img src="https://streak-stats.demolab.com/?user=Suryakant-Zalaki&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF"/>
 
----
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suryakant-Zalaki&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=ffffff"/>
 
-## 😴 Driver Drowsiness Detection
+</div>
 
-✔ AI Face Detection
+## 🏆 GitHub Trophies
 
-✔ Driver Alert System
+<div align="center">
 
-✔ OpenCV
+<img src="https://github-profile-trophy.vercel.app/?username=Suryakant-Zalaki&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10"/>
 
-**Tech:** Python • OpenCV
+</div>
 
----
+## 🐍 Contribution Snake
 
-## 💰 Budget & Expense Tracker
+<div align="center">
 
-✔ Income & Expense Tracking
+<img src="https://raw.githubusercontent.com/Suryakant-Zalaki/Suryakant-Zalaki/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
-✔ Responsive UI
+</div>
 
-✔ Local Storage
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-**Tech:** HTML • CSS • JavaScript
+## 🏆 Certifications
 
----
+<div align="center">
 
-# 📊 GitHub Analytics
+🎖️ **Java Full Stack Development** — KodNest &nbsp;|&nbsp; 🐍 **Python Basics** &nbsp;|&nbsp; 🤖 **Generative AI**
 
-<p align="center">
+</div>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Suryakant-Zalaki&show_icons=true&theme=tokyonight"/>
+## 💬 Random Dev Quote
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryakant-Zalaki&layout=compact&theme=tokyonight"/>
+<div align="center">
 
-</p>
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
----
+</div>
 
-# 🔥 GitHub Streak
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-<p align="center">
+## 🤝 Connect With Me
 
-<img src="https://streak-stats.demolab.com?user=Suryakant-Zalaki&theme=tokyonight"/>
+<div align="center">
 
-</p>
+[![Gmail](https://img.shields.io/badge/-suryakantczalaki%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryakantczalaki@gmail.com)
+[![GitHub](https://img.shields.io/badge/-Suryakant--Zalaki-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suryakant-Zalaki)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-id)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
+[![Buy Me a Coffee](https://img.shields.io/badge/-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/suryakantzalaki)
 
----
+</div>
 
-# 📈 Contribution Graph
+## 📞 Contact
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suryakant-Zalaki&theme=tokyo-night"/>
+📧 **Email:** suryakantczalaki@gmail.com &nbsp;|&nbsp; 📍 **Location:** Karnataka, India
 
-</p>
+⭐ **"Code. Learn. Build. Repeat."** ⭐
 
----
+</div>
 
-# 🏆 GitHub Trophies
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
 
-<p align="center">
+<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Suryakant-Zalaki&theme=tokyonight&margin-w=15"/>
+**Thanks for visiting my profile! Feel free to connect 🚀**
 
-</p>
-
----
-
-# 📜 Certifications
-
-🏅 Java Full Stack Development — KodNest
-
-🏅 Python Basics
-
-🏅 Generative AI
-
----
-
-# 💬 Random Dev Quote
-
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/Suryakant-Zalaki/Suryakant-Zalaki/output/github-contribution-grid-snake.svg"/>
-
-</p>
-
----
-
-# ☕ Support Me
-
-If you like my work, give a ⭐ to my repositories.
-
----
-
-<h2 align="center">
-
-✨ Keep Learning • Keep Building • Keep Growing ✨
-
-</h2>
-
-<h3 align="center">
-
-Thanks for visiting my profile ❤️
-
-</h3>
+</div>
