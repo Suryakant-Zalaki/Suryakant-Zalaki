@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suryakant%20Zalaki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20Automation%20Enthusiast&descAlignY=55&descSize=17"/>
@@ -272,4 +271,3 @@ Income & Expense Tracking • Responsive Design • Local Storage
 **Thanks for visiting my profile! Feel free to connect 🚀**
 
 </div>
-```
