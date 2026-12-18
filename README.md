@@ -21,7 +21,7 @@
 ## 🚀 About Me
 
 ```yaml
-name: "Suryakant Chandanna Zalaki"
+name: "Suryakant Zalaki"
 education: "Bachelor of Computer Applications (BCA), 2023 – 2026"
 role: ["Full Stack Web Developer", "Frontend Developer", "Open Source Learner"]
 location: "Karnataka, India"
