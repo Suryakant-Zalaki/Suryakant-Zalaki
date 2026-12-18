@@ -1,12 +1,13 @@
+```markdown
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suryakant%20Chandanna%20Zalaki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20Frontend%20Developer%20%7C%20Open%20Source%20Learner&descAlignY=55&descSize=18"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Suryakant%20Zalaki&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20Automation%20Enthusiast&descAlignY=55&descSize=17"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Hi+There!+I'm+Suryakant+%F0%9F%91%8B;Full+Stack+Web+Developer+%F0%9F%92%BB;Frontend+Developer+%7C+React.js+%E2%9A%9B%EF%B8%8F;BCA+Student+2023+-+2026+%F0%9F%8E%93;Open+Source+Learner+%F0%9F%8C%B1;Building+Real+World+Projects+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=750&lines=Hi+There!+I'm+Suryakant+%F0%9F%91%8B;Full+Stack+Web+Developer+%F0%9F%92%BB;Frontend+Developer+%E2%9A%9B%EF%B8%8F;Aspiring+Data+Analyst+%F0%9F%93%8A;Excel+%7C+SQL+%7C+Power+BI;AI+Automation+Enthusiast+%F0%9F%A4%96;Building+Real+World+Projects+%F0%9F%9A%80" alt="Typing SVG"/>
 </a>
 
-<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif/Developer.gif" width="450">
+<img src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif/Developer.gif" width="450" alt="Developer"/>
 
 <br/>
 
@@ -23,18 +24,31 @@
 ```yaml
 name: "Suryakant Zalaki"
 education: "Bachelor of Computer Applications (BCA), 2023 – 2026"
-role: ["Full Stack Web Developer", "Frontend Developer", "Open Source Learner"]
+role:
+  - "Full Stack Web Developer"
+  - "Frontend Developer"
+  - "Aspiring Data Analyst"
+  - "AI Automation Enthusiast"
 location: "Karnataka, India"
-focus: "Building responsive, user-friendly web applications"
-currently: "Sharpening skills through real-world projects"
-fun_fact: "I turn ☕ into 💻 code every single day"
+focus:
+  - "Web Development"
+  - "Data Analytics"
+  - "AI Automation"
+currently:
+  - "Improving Full Stack Development Skills"
+  - "Learning Advanced Excel and SQL"
+  - "Learning Power BI and Python Basics"
+  - "Exploring AI Automation"
+goal: "Build applications and transform data into meaningful insights"
 ```
 
 <div align="center">
 
-🎓 **Pursuing BCA (2023 – 2026)** &nbsp;|&nbsp; 📍 **Karnataka, India** &nbsp;|&nbsp; 📧 **suryakantczalaki@gmail.com**
+🎓 **BCA Graduate (2026)** &nbsp;|&nbsp; 📍 **Karnataka, India** &nbsp;|&nbsp; 📧 **suryakantczalaki@gmail.com**
 
-I am a passionate BCA student and aspiring **Full Stack Web Developer**. I enjoy creating responsive, user-friendly websites and learning modern web technologies. I am continuously improving my coding, problem-solving, and development skills through real-world projects.
+I am a passionate BCA graduate interested in **Full Stack Web Development, Data Analytics, and AI Automation**.
+
+I enjoy creating responsive, user-friendly websites and analyzing data to discover meaningful business insights. I continuously improve my coding, analytical, and problem-solving skills through practical projects and learning.
 
 </div>
 
@@ -49,8 +63,14 @@ I am a passionate BCA student and aspiring **Full Stack Web Developer**. I enjoy
 ![JavaScript](https://img.shields.io/badge/-JavaScript_ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/-React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+![Excel](https://img.shields.io/badge/-Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+![AI Automation](https://img.shields.io/badge/-AI_Automation-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
+
 ![Git](https://img.shields.io/badge/-Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
@@ -75,11 +95,34 @@ I am a passionate BCA student and aspiring **Full Stack Web Developer**. I enjoy
 
 <img src="https://skillicons.dev/icons?i=mysql&theme=dark" />
 
+**Data Analytics**
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+
 **Tools**
 
 <img src="https://skillicons.dev/icons?i=vscode,git,github,postman,figma&theme=dark" />
 
 </div>
+
+### 📊 Data Analytics Skills
+
+- **Excel:** Formulas, Functions, IF, AND, OR, VLOOKUP, XLOOKUP, Pivot Tables, Conditional Formatting, Data Cleaning.
+- **SQL:** SELECT, WHERE, GROUP BY, ORDER BY, JOINS, Subqueries, Aggregate Functions.
+- **Power BI:** Power Query, Data Modeling, DAX Basics, Interactive Dashboards.
+- **Python:** Programming Fundamentals and Data Analysis Basics.
+- **Data Visualization:** Reports, Charts, and Business Insights.
+
+### 🤖 AI & Automation
+
+- AI-Assisted Data Analysis
+- AI Productivity Tools
+- Workflow Automation
+- Intelligent Reporting
+- Process Optimization
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -92,6 +135,7 @@ I am a passionate BCA student and aspiring **Full Stack Web Developer**. I enjoy
 <td width="50%">
 
 ### 🎤 AI Mock Interview System
+
 Resume Upload • AI Interview Questions • AI Evaluation • Performance Analysis • AI Score & Feedback
 
 `HTML` `CSS` `JavaScript` `Python` `MySQL`
@@ -100,16 +144,19 @@ Resume Upload • AI Interview Questions • AI Evaluation • Performance Analy
 <td width="50%">
 
 ### 🚗 Vehicle Breakdown Assistant
+
 Emergency Vehicle Assistance • User Friendly Interface • Responsive Design
 
 `HTML` `CSS` `JavaScript` `MySQL`
 
 </td>
 </tr>
+
 <tr>
 <td width="50%">
 
 ### 😴 Driver Drowsiness Detection
+
 AI Face Detection • Driver Alert System • OpenCV Powered
 
 `Python` `OpenCV`
@@ -118,17 +165,25 @@ AI Face Detection • Driver Alert System • OpenCV Powered
 <td width="50%">
 
 ### 💰 Budget & Expense Tracker
+
 Income & Expense Tracking • Responsive Design • Local Storage
 
 `HTML` `CSS` `JavaScript`
 
 </td>
 </tr>
+
 </table>
+
+</div>
 
 📌 *Explore more on my [GitHub Repositories](https://github.com/Suryakant-Zalaki?tab=repositories)*
 
-</div>
+### 📊 Data Analytics Project Ideas
+
+- Excel Sales Analysis Dashboard
+- SQL Business Data Analysis
+- Power BI Interactive Dashboard
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -136,12 +191,15 @@ Income & Expense Tracking • Responsive Design • Local Storage
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Suryakant-Zalaki&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryakant-Zalaki&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Suryakant-Zalaki&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&icon_color=6C63FF&text_color=c9d1d9" alt="GitHub Stats"/>
 
-<img src="https://streak-stats.demolab.com/?user=Suryakant-Zalaki&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suryakant-Zalaki&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6C63FF&text_color=c9d1d9" alt="Top Languages"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suryakant-Zalaki&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=ffffff"/>
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=Suryakant-Zalaki&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=6C63FF&currStreakLabel=6C63FF" alt="GitHub Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Suryakant-Zalaki&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6C63FF&line=6C63FF&point=ffffff" width="100%" alt="Activity Graph"/>
 
 </div>
 
@@ -149,7 +207,7 @@ Income & Expense Tracking • Responsive Design • Local Storage
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Suryakant-Zalaki&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Suryakant-Zalaki&theme=tokyonight&no-frame=true&column=7&margin-w=10&margin-h=10" alt="GitHub Trophies"/>
 
 </div>
 
@@ -157,7 +215,7 @@ Income & Expense Tracking • Responsive Design • Local Storage
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Suryakant-Zalaki/Suryakant-Zalaki/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Suryakant-Zalaki/Suryakant-Zalaki/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
@@ -167,7 +225,11 @@ Income & Expense Tracking • Responsive Design • Local Storage
 
 <div align="center">
 
-🎖️ **Java Full Stack Development** — KodNest &nbsp;|&nbsp; 🐍 **Python Basics** &nbsp;|&nbsp; 🤖 **Generative AI**
+🎖️ **Java Full Stack Development** — KodNest
+
+🌐 **Web Development** — CodeAlpha
+
+🤖 **Introduction to Generative AI** — Google Cloud
 
 </div>
 
@@ -186,10 +248,12 @@ Income & Expense Tracking • Responsive Design • Local Storage
 <div align="center">
 
 [![Gmail](https://img.shields.io/badge/-suryakantczalaki%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:suryakantczalaki@gmail.com)
+
 [![GitHub](https://img.shields.io/badge/-Suryakant--Zalaki-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Suryakant-Zalaki)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin-id)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio-link.com)
-[![Buy Me a Coffee](https://img.shields.io/badge/-Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/suryakantzalaki)
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/suryakant-zalaki)
+
+[![Portfolio](https://img.shields.io/badge/-Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://suryakant-zalaki.github.io/Web-Developer-Portfolio/)
 
 </div>
 
@@ -199,9 +263,7 @@ Income & Expense Tracking • Responsive Design • Local Storage
 
 📧 **Email:** suryakantczalaki@gmail.com &nbsp;|&nbsp; 📍 **Location:** Karnataka, India
 
-⭐ **"Code. Learn. Build. Repeat."** ⭐
-
-</div>
+⭐ **"Code. Analyze. Build. Automate. Repeat."** ⭐
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
 
@@ -210,4 +272,4 @@ Income & Expense Tracking • Responsive Design • Local Storage
 **Thanks for visiting my profile! Feel free to connect 🚀**
 
 </div>
-Add my Suryakant Zalaki And also add data analytics
+```
